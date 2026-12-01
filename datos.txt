@@ -1,0 +1,13 @@
+BASE DE DATOS - PROYECTO ONE PIECEMotor de base de datos: SQLite
+Archivo: database.db
+Tabla: personajesEstructura de la tabla:- id: identificador único autoincremental.
+- nombre: nombre del personaje.
+- rol: rol del personaje.
+- descripcion: información del personaje.
+Operaciones CRUD:- CREATE: registrar nuevos personajes.
+- READ: consultar personajes almacenados.
+- UPDATE: actualizar la información de los personajes.
+- DELETE: eliminar personajes.
+Conexión con el servidor mediante Node.js y Express.
+Comunicación entre frontend y backend mediante una API REST.
+La información se almacena de manera persistente en SQLite.
