@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa del mundo - One Piece</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>El mundo de One Piece</h1>
+        <p>Explora los mares y sus secretos</p>
+    </header>
+
+  
+
+<nav id="navbar">
+    <a href="index.html#inicio">Inicio</a>
+    <a href="personajes.html">Personajes</a>
+    <a href="index.html#carrusel">Carrusel</a>
+    <a href="index.html#tabla-personajes">Tripulación</a>
+    <a href="index.html#historia">Historia</a>
+    <a href="index.html#formulario">Formulario</a>
+    <a href="index.html#acerca">Acerca de</a>
+    <a href="crud.html">Gestionar personajes</a>
+    <a href="mapa.html" class="activo">Mapa del mundo</a>
+</nav>
+
+
+    <main class="contenedor-mapa">
+
+        <h2>Mapa interactivo</h2>
+
+        <p>Selecciona una región del mapa para conocer más sobre ella.</p>
+
+        <div class="imagen-mapa">
+
+            <img src="img/mapa.jpeg"
+                 alt="Mapa del mundo de One Piece"
+                 width="1000"
+                 height="509"
+                 usemap="#mundo">
+
+        </div>
+
+        <map name="mundo">
+
+            <!-- RED LINE -->
+
+            <area shape="poly"
+                  coords="450,0,540,0,568,35,530,65,573,120,520,185,500,245,540,320,550,360,520,420,530,509,440,509,425,460,450,390,440,345,465,290,485,245,450,185,405,160,440,120,405,90,450,65"
+                  href="#redline"
+                  alt="Red Line"
+                  title="Red Line">
+
+            <!-- NORTH BLUE -->
+
+            <area shape="rect"
+                  coords="90,0,440,195"
+                  href="#northblue"
+                  alt="North Blue"
+                  title="North Blue">
+
+            <!-- EAST BLUE -->
+
+            <area shape="rect"
+                  coords="550,0,940,195"
+                  href="#eastblue"
+                  alt="East Blue"
+                  title="East Blue">
+
+            <!-- WEST BLUE -->
+
+            <area shape="rect"
+                  coords="80,316,440,509"
+                  href="#westblue"
+                  alt="West Blue"
+                  title="West Blue">
+
+            <!-- SOUTH BLUE -->
+
+            <area shape="rect"
+                  coords="540,316,950,509"
+                  href="#southblue"
+                  alt="South Blue"
+                  title="South Blue">
+
+            <!-- CALM BELT SUPERIOR -->
+
+            <area shape="rect"
+                  coords="50,195,455,213"
+                  href="#calmbelt"
+                  alt="Calm Belt superior"
+                  title="Calm Belt">
+
+            <area shape="rect"
+                  coords="535,195,950,213"
+                  href="#calmbelt"
+                  alt="Calm Belt superior"
+                  title="Calm Belt">
+
+            <!-- NUEVO MUNDO -->
+
+            <area shape="rect"
+                  coords="45,214,455,297"
+                  href="#newworld"
+                  alt="Nuevo Mundo"
+                  title="New World">
+
+            <!-- PARADISE -->
+
+            <area shape="rect"
+                  coords="545,214,955,297"
+                  href="#paradise"
+                  alt="Paradise"
+                  title="Paradise">
+
+            <!-- CALM BELT INFERIOR -->
+
+            <area shape="rect"
+                  coords="50,298,455,316"
+                  href="#calmbelt"
+                  alt="Calm Belt inferior"
+                  title="Calm Belt">
+
+            <area shape="rect"
+                  coords="535,298,950,316"
+                  href="#calmbelt"
+                  alt="Calm Belt inferior"
+                  title="Calm Belt">
+
+        </map>
+
+        <div class="menu-regiones">
+            <a href="#northblue">North Blue</a>
+            <a href="#eastblue">East Blue</a>
+            <a href="#westblue">West Blue</a>
+            <a href="#southblue">South Blue</a>
+            <a href="#redline">Red Line</a>
+            <a href="#newworld">New World</a>
+            <a href="#paradise">Paradise</a>
+            <a href="#calmbelt">Calm Belt</a>
+        </div>
+
+        <section id="northblue" class="region">
+            <h2>North Blue</h2>
+            <p>Mar de origen de Sanji, Trafalgar Law
+            y Donquixote Doflamingo.</p>
+        </section>
+
+        <section id="eastblue" class="region">
+            <h2>East Blue</h2>
+            <p>Es el mar donde comienza la aventura
+            de Monkey D. Luffy y donde reúne a sus
+            primeros compañeros de tripulación.</p>
+        </section>
+
+        <section id="westblue" class="region">
+            <h2>West Blue</h2>
+            <p>Mar de origen de Nico Robin y lugar
+            donde se encontraba la isla de Ohara.</p>
+        </section>
+
+        <section id="southblue" class="region">
+            <h2>South Blue</h2>
+            <p>Mar de origen de personajes como
+            Franky, Portgas D. Ace y Eustass Kid.</p>
+        </section>
+
+        <section id="redline" class="region">
+            <h2>Red Line</h2>
+            <p>Continente gigantesco que rodea el
+            mundo de One Piece y que, junto con
+            la Grand Line, divide los cuatro mares.</p>
+        </section>
+
+        <section id="newworld" class="region">
+            <h2>New World - Nuevo Mundo</h2>
+            <p>Segunda mitad de la Grand Line.
+            Es una región extremadamente peligrosa,
+            donde operan los piratas más poderosos.</p>
+        </section>
+
+        <section id="paradise" class="region">
+            <h2>Paradise</h2>
+            <p>Primera mitad de la Grand Line.
+            Aquí se encuentran lugares como
+            Alabasta, Skypiea y Water Seven.</p>
+        </section>
+
+        <section id="calmbelt" class="region">
+            <h2>Calm Belt</h2>
+            <p>Franjas marítimas que rodean la Grand
+            Line, caracterizadas por la ausencia de
+            viento y corrientes y por la presencia
+            de enormes Reyes Marinos.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>One Piece - Proyecto web</p>
+        <p>Mapa fanmade creado por Xads181</p>
+    </footer>
+
+</body>
+</html>
