@@ -1,0 +1,549 @@
+/* Configuración general */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 70px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* Encabezado */
+header {
+    background-color: #c62828;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 32px;
+}
+
+/* Menú */
+#navbar {
+    background-color: #222;
+    text-align: center;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+#navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+#navbar a:hover {
+    text-decoration: underline;
+}
+
+/* Contenido principal */
+#content {
+    max-width: 1200px;
+    margin: 25px auto;
+    padding: 0 20px;
+}
+
+/* Portada */
+.hero {
+    background-color: #ffca28;
+    text-align: center;
+    padding: 35px 20px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.hero h2 {
+    margin-bottom: 10px;
+}
+
+.hero p {
+    margin-bottom: 20px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background-color: #c62828;
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+.hero-btn:hover {
+    background-color: #a51e1e;
+}
+
+/* Distribución de la wiki */
+.layout {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.contenido-wiki {
+    min-width: 0;
+}
+
+/* Barra lateral */
+aside {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+aside h2 {
+    color: #c62828;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+aside ul {
+    list-style: none;
+    margin-bottom: 25px;
+}
+
+aside li {
+    margin-bottom: 8px;
+}
+
+aside a {
+    color: #222;
+    text-decoration: none;
+}
+
+aside a:hover {
+    text-decoration: underline;
+}
+
+aside p {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+/* Secciones */
+.page {
+    background-color: white;
+    padding: 25px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    scroll-margin-top: 80px;
+}
+
+.page h2 {
+    color: #c62828;
+    margin-bottom: 20px;
+}
+
+/* Carrusel */
+.carrusel {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding-bottom: 15px;
+}
+
+.carrusel-card {
+    min-width: 180px;
+    background-color: #fafafa;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: center;
+}
+
+.carrusel-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+.carrusel-card h3 {
+    color: #c62828;
+    padding: 10px;
+}
+
+.texto-carrusel {
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* Personajes */
+.personajes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: #fafafa;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.card h3 {
+    color: #c62828;
+    margin: 12px 8px 5px;
+}
+
+.card p {
+    padding: 0 12px 15px;
+    font-size: 14px;
+}
+
+.boton-volver {
+    margin-top: 25px;
+}
+
+/* Tabla */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: white;
+}
+
+caption {
+    padding: 12px;
+    font-weight: bold;
+    color: #c62828;
+    font-size: 20px;
+}
+
+th, td {
+    border: 1px solid #999;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #c62828;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f4f4f4;
+}
+
+/* Formulario */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+form input,
+form textarea,
+form select {
+    padding: 10px;
+    border: 1px solid #999;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+form textarea {
+    resize: vertical;
+    max-width: 100%;
+}
+
+form select[multiple] {
+    height: 120px;
+}
+
+form input[type="button"] {
+    background-color: #c62828;
+    color: white;
+    border: none;
+    cursor: pointer;
+    width: fit-content;
+    padding: 10px 18px;
+}
+
+form input[type="button"]:hover {
+    background-color: #a51e1e;
+}
+
+.aviso {
+    font-size: 13px;
+    color: #555;
+}
+
+/* Marco */
+iframe {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+/* Pie de página */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Pantallas pequeñas */
+@media (max-width: 750px) {
+
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    #navbar a {
+        display: inline-block;
+        margin: 5px 8px;
+    }
+
+    #content {
+        padding: 0 12px;
+    }
+
+    .page {
+        padding: 18px;
+        overflow-x: auto;
+    }
+
+    .personajes {
+        grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    }
+
+    .card img {
+        height: 170px;
+    }
+
+    .carrusel-card {
+        min-width: 150px;
+    }
+
+    .carrusel-card img {
+        height: 150px;
+    }
+
+    iframe {
+        width: 100%;
+    }
+}
+
+/* Estilos del CRUD */
+
+.crud-container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 25px;
+    background: #ffffff;
+    color: #222222;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000020;
+}
+
+#formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 35px;
+}
+
+#formulario input,
+#formulario textarea {
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 16px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#formulario textarea {
+    min-height: 90px;
+}
+
+.crud-container button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#btnGuardar {
+    background: #d62828;
+    color: white;
+}
+
+#btnCancelar {
+    background: #777777;
+    color: white;
+}
+
+.tabla-contenedor {
+    overflow-x: auto;
+}
+
+.tabla-crud {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.tabla-crud th {
+    background: #d62828;
+    color: white;
+    padding: 12px;
+}
+
+.tabla-crud td {
+    padding: 12px;
+    border-bottom: 1px solid #dddddd;
+}
+
+.tabla-crud tr:nth-child(even) {
+    background: #f5f5f5;
+}
+
+.btn-editar {
+    background: #ffc107;
+    color: #222222;
+    margin: 3px;
+}
+
+.btn-eliminar {
+    background: #dc3545;
+    color: white;
+    margin: 3px;
+}
+
+.crud-container button:hover {
+    opacity: 0.85;
+}
+
+/* MAPA INTERACTIVO DE ONE PIECE */
+
+html {
+    scroll-behavior: smooth;
+}
+
+.contenedor-mapa {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #f5e6c8;
+    color: #212121;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.imagen-mapa {
+    overflow-x: auto;
+    padding-bottom: 10px;
+}
+
+.imagen-mapa img {
+    display: block;
+    width: 1000px;
+    height: 509px;
+    max-width: none;
+    margin: auto;
+    border: 4px solid #8b4513;
+    box-sizing: content-box;
+    border-radius: 8px;
+}
+
+.menu-regiones {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 25px 0;
+}
+
+.menu-regiones a {
+    background-color: #14213d;
+    color: white;
+    padding: 12px 18px;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.menu-regiones a:hover {
+    background-color: #c62828;
+    color: white;
+}
+
+.region {
+    margin: 25px 0;
+    padding: 20px;
+    background-color: #ffffff;
+    border-left: 5px solid #c62828;
+    border-radius: 8px;
+    text-align: left;
+    scroll-margin-top: 100px;
+}
+
+.region h2 {
+    color: #c62828;
+}
+
+.region:target {
+    background-color: #fff3cd;
+    border-left: 5px solid #e6b800;
+    box-shadow: 0 0 12px #e6b800;
+}
+
+/* MENU DE NAVEGACION */
+
+#navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    background-color: #212121;
+    padding: 15px;
+}
+
+#navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+#navbar a:hover {
+    background-color: #c62828;
+    color: white;
+}
+
+#navbar a.activo {
+    background-color: #c62828;
+    color: white;
+}

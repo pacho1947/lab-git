@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One Piece Wiki</title>
+    <base target="_self">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Encabezado -->
+    <header>
+        <h1>One Piece Wiki</h1>
+        <p>Conoce la historia y sus personajes</p>
+    </header>
+
+    <!-- Menú de navegación -->
+    <nav id="navbar">
+        <a href="#inicio">Inicio</a>
+        <a href="personajes.html">Personajes</a>
+        <a href="#carrusel">Carrusel</a>
+        <a href="#tabla-personajes">Tripulación</a>
+        <a href="#historia">Historia</a>
+        <a href="#formulario">Formulario</a>
+        <a href="#acerca">Acerca de</a>
+        <a href="crud.html">Gestionar personajes</a>
+        <a href="mapa.html">Mapa del mundo</a>
+    </nav>
+
+    <!-- Contenido principal -->
+    <main id="content">
+
+        <!-- Portada -->
+        <section id="inicio" class="hero">
+            <h2>Bienvenido a One Piece</h2>
+            <p>
+                Acompaña a Monkey D. Luffy y su tripulación
+                en la búsqueda del legendario tesoro One Piece.
+            </p>
+            <a class="hero-btn" href="personajes.html">Conocer personajes</a>
+        </section>
+
+        <div class="layout">
+
+            <!-- Barra lateral -->
+            <aside>
+                <h2>Contenido</h2>
+
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="personajes.html">Personajes</a></li>
+                    <li><a href="#tabla-personajes">Tabla de personajes</a></li>
+                    <li><a href="#historia">Historia</a></li>
+                    <li><a href="#formulario">Formulario</a></li>
+                    <li><a href="#acerca">Acerca de</a></li>
+                </ul>
+
+                <h2>Datos rápidos</h2>
+                <p><strong>Creador:</strong> Eiichiro Oda</p>
+                <p><strong>Género:</strong> Aventura</p>
+                <p><strong>Protagonista:</strong> Luffy</p>
+            </aside>
+
+            <!-- Información de la wiki -->
+            <div class="contenido-wiki">
+
+                <!-- Carrusel -->
+                <section id="carrusel" class="page">
+                    <h2>Personajes destacados</h2>
+
+                    <div class="carrusel">
+
+                        <div class="carrusel-card">
+                            <img src="img/luffy.jpg" alt="Luffy">
+                            <h3>Monkey D. Luffy</h3>
+                        </div>
+
+                        <div class="carrusel-card">
+                            <img src="img/zoro.jpg" alt="Zoro">
+                            <h3>Roronoa Zoro</h3>
+                        </div>
+
+                        <div class="carrusel-card">
+                            <img src="img/nami.jpg" alt="Nami">
+                            <h3>Nami</h3>
+                        </div>
+
+                        <div class="carrusel-card">
+                            <img src="img/sanji.jpg" alt="Sanji">
+                            <h3>Sanji</h3>
+                        </div>
+
+                        <div class="carrusel-card">
+                            <img src="img/chopper.jpg" alt="Chopper">
+                            <h3>Chopper</h3>
+                        </div>
+
+                    </div>
+
+                    <p class="texto-carrusel">Desliza para conocer más personajes</p>
+
+                    <a class="hero-btn" href="personajes.html">Ver todos los personajes</a>
+                </section>
+
+                <!-- Tabla de personajes -->
+                <section id="tabla-personajes" class="page">
+                    <h2>Información de la tripulación</h2>
+
+                    <table>
+                        <caption>Tripulación del Sombrero de Paja</caption>
+
+                        <tr>
+                            <th rowspan="2">Personaje</th>
+                            <th colspan="2">Información</th>
+                            <th rowspan="2">Grupo</th>
+                        </tr>
+
+                        <tr>
+                            <th>Rol</th>
+                            <th>Sueño</th>
+                        </tr>
+
+                        <tr>
+                            <td>Monkey D. Luffy</td>
+                            <td>Capitán</td>
+                            <td>Ser el Rey de los Piratas</td>
+                            <td rowspan="3" align="center">Tripulación principal</td>
+                        </tr>
+
+                        <tr>
+                            <td>Roronoa Zoro</td>
+                            <td>Espadachín</td>
+                            <td>Ser el mejor espadachín</td>
+                        </tr>
+
+                        <tr>
+                            <td>Nami</td>
+                            <td>Navegante</td>
+                            <td>Dibujar un mapa del mundo</td>
+                        </tr>
+
+                        <tr>
+                            <td>Sanji</td>
+                            <td>Cocinero</td>
+                            <td>Encontrar el All Blue</td>
+                            <td>Tripulación principal</td>
+                        </tr>
+
+                        <tr>
+                            <th colspan="2">Total de personajes mostrados</th>
+                            <td colspan="2" align="center">4</td>
+                        </tr>
+                    </table>
+                </section>
+
+                <!-- Historia -->
+                <section id="historia" class="page">
+                    <h2>Historia</h2>
+                    <p>
+                        One Piece cuenta las aventuras de Luffy, quien viaja
+                        por el mar para encontrar el tesoro One Piece y
+                        convertirse en el Rey de los Piratas.
+                    </p>
+                </section>
+
+                <!-- Formulario -->
+                <section id="formulario" class="page">
+                    <h2>Formulario de opinión</h2>
+
+                    <p>Comparte tu opinión sobre One Piece</p>
+
+                    <form>
+
+                        <label for="nombre">Nombre:</label>
+                        <input type="text" id="nombre" name="nombre">
+
+                        <label for="clave">Contraseña:</label>
+                        <input type="password" id="clave" name="clave">
+
+                        <label for="opinion">¿Qué opinas de One Piece?</label>
+                        <textarea name="opinion" id="opinion" rows="5" cols="40" wrap="soft">Escribe tu opinión aquí</textarea>
+
+                        <label for="personaje-favorito">Personaje favorito:</label>
+                        <select name="personaje" id="personaje-favorito">
+                            <option value="Luffy">Luffy</option>
+                            <option value="Zoro">Zoro</option>
+                            <option value="Nami">Nami</option>
+                            <option value="Sanji">Sanji</option>
+                            <option value="Chopper">Chopper</option>
+                        </select>
+
+                        <label for="categorias">¿Qué te gusta de la serie? (Puedes elegir varias)</label>
+                        <select name="categorias" id="categorias" size="4" multiple>
+                            <option value="Historia">Historia</option>
+                            <option value="Personajes">Personajes</option>
+                            <option value="Aventuras">Aventuras</option>
+                            <option value="Peleas">Peleas</option>
+                        </select>
+                        <input type="button" value="Formulario de ejemplo">
+
+                    </form>
+                </section>
+
+                <!-- Acerca de -->
+                <section id="acerca" class="page">
+                    <h2>Acerca de esta wiki</h2>
+                    <p>
+                        Esta página presenta información básica sobre
+                        One Piece y sus personajes. Fue creada utilizando
+                        HTML y CSS.
+                    </p>
+                </section>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>One Piece Wiki</p>
+    </footer>
+
+</body>
+</html>
