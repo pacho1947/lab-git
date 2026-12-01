@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de personajes - One Piece</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Gestión de personajes</h1>
+        <p>Base de datos de One Piece</p>
+    </header>
+
+    <nav id="navbar">
+        <a href="index.html">Inicio</a>
+        <a href="personajes.html">Personajes</a>
+        <a href="crud.html">Gestionar personajes</a>
+    </nav>
+
+    <main class="crud-container">
+
+        <h2>Registra los personajes que tu quieras y pienses que nos hacen falta añadir</h2>
+
+        <form id="formulario">
+
+            <input type="hidden" id="personajeId">
+
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" required>
+
+            <label for="rol">Rol:</label>
+            <input type="text" id="rol" required>
+
+            <label for="descripcion">Descripción:</label>
+            <textarea id="descripcion" required></textarea>
+
+            <button type="submit" id="btnGuardar">
+                Agregar personaje
+            </button>
+
+            <button type="button" id="btnCancelar">
+                Cancelar
+            </button>
+
+        </form>
+
+        <h2>Personajes registrados</h2>
+
+        <div class="tabla-contenedor">
+            <table class="tabla-crud">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nombre</th>
+                        <th>Rol</th>
+                        <th>Descripción</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tablaPersonajes"></tbody>
+            </table>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>One Piece Wiki</p>
+    </footer>
+
+    <script src="crud.js"></script>
+
+</body>
+</html>
