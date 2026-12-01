@@ -7,7 +7,8 @@ const app = express();
 const PORT = 3000;
 
 app.use(express.json());
-
+// Conexion con la base de datos SQLite.
+// Permite almacenar los personajes de forma persistente.
 // Conectar con SQLite
 const db = new sqlite3.Database(
     path.join(__dirname, 'database.db')
@@ -36,7 +37,8 @@ app.get('/:archivo', (req, res, next) => {
 });
 
 app.use('/img', express.static(path.join(__dirname, 'img')));
-
+// Creacion automatica de la tabla personajes.
+// Cada personaje tiene un identificador unico.
 // Crear tabla de personajes
 db.run(`
     CREATE TABLE IF NOT EXISTS personajes (
@@ -56,8 +58,7 @@ db.run(`
         console.log('Servidor en http://localhost:3000');
     });
 });
-
-// READ: Consultar personajes
+// READ: consultar los personajes almacenados en SQLite.
 app.get('/api/personajes', (req, res) => {
     db.all('SELECT * FROM personajes ORDER BY id', [], (err, rows) => {
         if (err) {
@@ -67,7 +68,7 @@ app.get('/api/personajes', (req, res) => {
     });
 });
 
-// CREATE: Agregar personaje
+// CREATE: registrar un nuevo personaje en la base de datos.
 app.post('/api/personajes', (req, res) => {
     const { nombre, rol, descripcion } = req.body;
 
@@ -94,7 +95,7 @@ app.post('/api/personajes', (req, res) => {
     );
 });
 
-// UPDATE: Editar personaje
+// UPDATE: modificar un personaje existente mediante su ID.
 app.put('/api/personajes/:id', (req, res) => {
     const { nombre, rol, descripcion } = req.body;
     const id = req.params.id;
@@ -122,7 +123,7 @@ app.put('/api/personajes/:id', (req, res) => {
     );
 });
 
-// DELETE: Eliminar personaje
+// DELETE: eliminar un personaje de la base de datos mediante su ID.
 app.delete('/api/personajes/:id', (req, res) => {
     const id = req.params.id;
 
